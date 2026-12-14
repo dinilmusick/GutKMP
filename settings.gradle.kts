@@ -1,1 +1,1 @@
-rootProject.name = "GutKMP"
+rootProject.name = "gut-kmp"
